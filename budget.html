@@ -123,7 +123,7 @@ const money=v=>"$"+v+"k";
 document.getElementById("chart").innerHTML=tiers.map(t=>{
   const l=pct(t.tot[0]),w=pct(t.tot[1])-l;
   const eqw=Math.min(100,(t.eq[0]+t.eq[1])/(t.tot[0]+t.tot[1])*100);
-  return `<div class="row"><div><b>${t.n}</b><span>${t.d}</span></div><div class="track"><div class="bar" style="left:${l}%;width:${w}%"><i style="width:${eqw}%"></i></div><span class="val" style="left:calc(${l+w}% + 8px)">${money(t.tot[0])}–${money(t.tot[1])}</span></div></div>`;
+  return `<div class="row"><div><b>${t.n}</b><span>${t.d}</span></div><div class="track"><div class="bar" style="left:${l}%;width:${w}%"><i style="width:${eqw}%"></i></div><span class="val" style="${l+w>60?`right:calc(${100-l}% + 8px)`:`left:calc(${l+w}% + 8px)`}">${money(t.tot[0])}–${money(t.tot[1])}</span></div></div>`;
 }).join("");
 document.getElementById("ticks").innerHTML=[0,20,40,60].map(v=>`<em style="left:${pct(v)}%">${money(v)}</em>`).join("");
 const rows=[
