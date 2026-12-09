@@ -14,6 +14,7 @@ This repository holds the program's public web pages.
 |---|---|
 | [`index.html`](index.html) | Main showcase site: the STEM curriculum modules, the Michigan Showcase Tour, sponsorship tiers with an interactive budget explorer, and the mobile "pit crew" logistics plan. |
 | [`budget.html`](budget.html) | **NextGen Flight 313 program budget.** This is a draft planning estimate for a 12-week Boys & Girls Club pilot cohort. It covers first-year cost by program size, what the money buys, the timeline from approval to showcase, and planning assumptions. |
+| [`program-brief.md`](program-brief.md) | Program brief: goals, the flight and driving tracks, the 8–10 week cohort outline, and the Detroit Auto Show Industry Day display plan. |
 | [`project.html`](project.html) | An earlier copy of the budget page. It has the same content and a heading typo ("NetGen"). It can probably be removed. |
 
 ## Program at a glance
@@ -45,7 +46,7 @@ The plan assumes a cohort of 12–15 members aged 12–18, meeting for two 2½-h
 ### Budget summary (draft, December 2026)
 - **Pilot cohort, all in:** about **$12,000–$23,000** before partner contributions
 - **Year two and later:** about **$5,000–$9,000 per cohort**, since the equipment is reused
-- **Sponsor rig tiers (from `index.html`):** Core Simulation Rig about $2,750, Full-Motion Upgrade about $2,500, Tour-Ready Package about $1,000, for about **$6,250** total. A commercial turnkey simulator costs $15,000 or more.
+- **Sponsor rig tiers (from `index.html`):** Core Simulation Rig about $5,000, Full-Motion Upgrade about $4,500, Tour-Ready Package about $2,000, for about **$11,500** total (planning range **$10,000–$13,000 per rig**). A commercial turnkey simulator costs $15,000–$22,000 or more.
 
 > All figures are estimates, not quotes. They will firm up after vendor quotes and sponsor meetings.
 
