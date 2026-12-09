@@ -46,7 +46,7 @@ The plan assumes a cohort of 12–15 members aged 12–18, meeting for two 2½-h
 ### Budget summary (draft, December 2026)
 - **Pilot cohort, all in:** about **$12,000–$23,000** before partner contributions
 - **Year two and later:** about **$5,000–$9,000 per cohort**, since the equipment is reused
-- **Sponsor rig tiers (from `index.html`):** Core Simulation Rig about $2,750, Full-Motion Upgrade about $2,500, Tour-Ready Package about $1,000, for about **$6,250** total. A commercial turnkey simulator costs $15,000 or more.
+- **Sponsor rig tiers (from `index.html`):** Core Simulation Rig about $5,000, Full-Motion Upgrade about $4,500, Tour-Ready Package about $2,000, for about **$11,500** total (planning range **$10,000–$13,000 per rig**). A commercial turnkey simulator costs $15,000–$22,000 or more.
 
 > All figures are estimates, not quotes. They will firm up after vendor quotes and sponsor meetings.
 
