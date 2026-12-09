@@ -14,6 +14,7 @@ This repository holds the program's public web pages.
 |---|---|
 | [`index.html`](index.html) | Main showcase site: the STEM curriculum modules, the Michigan Showcase Tour, sponsorship tiers with an interactive budget explorer, and the mobile "pit crew" logistics plan. |
 | [`budget.html`](budget.html) | **NextGen Flight 313 program budget.** This is a draft planning estimate for a 12-week Boys & Girls Club pilot cohort. It covers first-year cost by program size, what the money buys, the timeline from approval to showcase, and planning assumptions. |
+| [`program-brief.md`](program-brief.md) | Program brief: goals, the flight and driving tracks, the 8–10 week cohort outline, and the Detroit Auto Show Industry Day display plan. |
 | [`project.html`](project.html) | An earlier copy of the budget page. It has the same content and a heading typo ("NetGen"). It can probably be removed. |
 
 ## Program at a glance
